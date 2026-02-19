@@ -9,4 +9,8 @@ coloque el usuario, contrañse y BD
 1.2 docker exec -it oracle19c sqlplus system/admin@//localhost:1521/orapdb1
 
 1.3 ejecute el comando: @/home/init.sql
+
+despues de crear la BD, del archivo init.sql
+
+Monte el respositorio en inteliji, actualice las dependecias, y corra el proyecto-
  
